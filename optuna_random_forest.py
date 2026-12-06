@@ -40,7 +40,7 @@ def objective(trial):
 
         mlflow.log_params(params)
         mlflow.log_metrics(metrics)
-        mlflow.sklearn.log_model(model, artifact_path="model")
+        mlflow.sklearn.log_model(model, artifact_path="model", skops_trusted_types=["sklearn.tree._tree.Tree"])
         log_plots(model, X_val, y_val)
     return metrics["f1"]
 
