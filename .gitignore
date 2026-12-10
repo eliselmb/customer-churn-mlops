@@ -2,6 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+mlartifacts/
+mlruns/
+mlflow.db
+data/
 
 # C extensions
 *.so
